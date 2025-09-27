@@ -1,0 +1,43 @@
+[tool.poetry]
+name = "crewai-agent"
+version = "0.1.0"
+description = "CrewAI智能体测试验证项目"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "crewai_agent"}]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<=3.13"
+crewai = "^0.80.0"
+crewai-tools = "^0.14.0"
+langchain = "^0.3.0"
+langchain-core = "^0.3.0"
+langchain-openai = "^0.2.0"
+langchain-community = "^0.3.0"
+dashscope = "^1.14.0"
+pydantic = "^2.8.0"
+python-dotenv = "^1.0.0"
+streamlit = "^1.40.0"
+fastapi = "^0.115.0"
+uvicorn = "^0.32.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+black = "^24.0.0"
+flake8 = "^7.0.0"
+mypy = "^1.13.0"
+jupyter = "^1.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
